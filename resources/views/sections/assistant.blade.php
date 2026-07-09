@@ -11,7 +11,7 @@
             [
                 'course'      => 'Algorithm and Programming Practicum',
                 'code'        => 'IF21103 · Semester Ganjil 2023/2024',
-                'position'    => 'Staff Asisten',
+                'position'    => 'Staff',
                 'desc'        => 'Membimbing mahasiswa dalam memahami konsep dasar algoritma, pemrograman, dan penyelesaian masalah melalui praktikum.',
                 'icon'        => 'fa-code',
                 'accent'      => '#818cf8',
@@ -27,7 +27,7 @@
             [
                 'course'      => 'Data Structures Practicum',
                 'code'        => 'IF21203 · Semester Genap 2023/2024',
-                'position'    => 'Staff Asisten',
+                'position'    => 'Staff',
                 'desc'        => 'Membimbing mahasiswa dalam mempelajari implementasi struktur data, algoritma, dan penerapannya dalam pemrograman.',
                 'icon'        => 'fa-diagram-project',
                 'accent'      => '#a78bfa',
@@ -43,7 +43,7 @@
             [
                 'course'      => 'Basic Programming Practicum',
                 'code'        => 'IF3105 · Semester Ganjil 2024/2025',
-                'position'    => 'Koordinator Asisten',
+                'position'    => 'Koordinator',
                 'desc'        => 'Mendampingi mahasiswa dalam mempelajari dasar-dasar pemrograman, sintaks, serta logika pemrograman melalui praktikum.',
                 'icon'        => 'fa-terminal',
                 'accent'      => '#c084fc',
@@ -63,7 +63,7 @@
             [
                 'course'      => 'Data Structures Practicum',
                 'code'        => 'IF21203 · Semester Genap 2024/2025',
-                'position'    => 'Koordinator Asisten',
+                'position'    => 'Koordinator',
                 'desc'        => 'Mendampingi mahasiswa dalam memahami implementasi struktur data dan algoritma melalui kegiatan praktikum.',
                 'icon'        => 'fa-code-branch',
                 'accent'      => '#f472b6',
